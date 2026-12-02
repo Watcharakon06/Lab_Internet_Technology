@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo 'Hello Watcharakon Mathukhan 6830202400!';
+?> 
+
+</body>
+</html>
