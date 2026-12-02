@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<?php
+echo 'Hello Watcharakon Mathukhan 6830202400!';
+echo 'Year 2';
+echo 'Major DST';
+?> 
+
+</body>
+</html>
