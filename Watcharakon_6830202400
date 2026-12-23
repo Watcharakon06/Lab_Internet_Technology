@@ -4,6 +4,12 @@
 
 <?php
 echo 'Hello Watcharakon Mathukhan 6830202400!';
+echo 'Year 2';
+echo 'Major DST';
+echo 'Age = ' . (10 + 10) . '<br>';
+echo 'Age = ' . (25 - 5) . '<br>';
+echo 'Age = ' . (5 * 4) . '<br>';
+echo 'Age = ' . (100 / 5) . '<br>';
 ?> 
 
 </body>
